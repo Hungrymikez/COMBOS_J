@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>COMBOS J - La hamburguesa más jugosa de la ciudad</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet"/>
+  <!-- Bootstrap 5.3 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Font Awesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="css/styles.css">
+
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+        <img src="img/combosj_logo2.png" alt="Logo COMBOSJ" width="100px" height="100px" class="d-inline-block align-text-top rounded">
+        
+        </a>
+
+        <!-- <a class="navbar-brand" href="#inicio">COMBOS J</a> -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#especialidades">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="#promociones">Promociones</a></li>
+            <li class="nav-item"><a class="nav-link" href="#como-pedir">Cómo Pedir</a></li>
+            <li class="nav-item"><a class="nav-link" href="#testimonios">Testimonios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="hero d-flex align-items-center">
+    <div class="floating-burger"></div>
+    <div class="floating-burger"></div>
+    <div class="floating-burger"></div>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-9 pt-5">
+          <h1>LA HAMBURGUESA MÁS JUGOSA DE EL LUGAR !!!</h1>
+          <h2>Ingredientes frescos, sabor incomparable, hecho con mucho amor . ¡Haz tu pedido y recibe en minutos!</h2>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a href="#especialidades" class="btn btn-primary btn-lg">Ver Menú</a>
+            <a href="#contacto" class="btn btn-outline-light btn-lg">Pedir a Domicilio</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Especialidades -->
+  <section id="especialidades" class="section">
+    <div class="container">
+      <h2 class="section-title">Nuestras Especialidades</h2>
+      <div class="row g-5">
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-special" onclick="openProductModal('Clásica J', '$9.99', 'Carne 100% res, lechuga, tomate, queso cheddar y nuestra salsa secreta.', ['https://placehold.co/600x400/E31837/FFFFFF?text=Hamburguesa+Clásica+1', 'https://placehold.co/600x400/4CAF50/FFFFFF?text=Hamburguesa+Clásica+2', 'https://placehold.co/600x400/FF9800/FFFFFF?text=Hamburguesa+Clásica+3'])">
+            <img src="https://placehold.co/300x220/E31837/FFFFFF?text=Hamburguesa+Clásica" class="card-img-top" alt="Hamburguesa Clásica">
+            <div class="card-body">
+              <h5 class="card-title">Clásica J</h5>
+              <p class="card-text">Carne 100% res, lechuga, tomate, queso cheddar y nuestra salsa secreta.</p>
+              <p class="card-price">$9.99</p>
+              <button class="btn btn-add"><i class="fas fa-plus"></i> Añadir</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-special" onclick="openProductModal('Papas J', '$4.99', 'Papas crujientes cortadas a mano, sazonadas con sal marina y hierbas.', ['https://placehold.co/600x400/FF6B35/FFFFFF?text=Papas+Fritas+1', 'https://placehold.co/600x400/9C27B0/FFFFFF?text=Papas+Fritas+2', 'https://placehold.co/600x400/3F51B5/FFFFFF?text=Papas+Fritas+3'])">
+            <img src="https://placehold.co/300x220/FF6B35/FFFFFF?text=Papas+Fritas" class="card-img-top" alt="Papas Fritas">
+            <div class="card-body">
+              <h5 class="card-title">Papas J</h5>
+              <p class="card-text">Papas crujientes cortadas a mano, sazonadas con sal marina y hierbas.</p>
+              <p class="card-price">$4.99</p>
+              <button class="btn btn-add"><i class="fas fa-plus"></i> Añadir</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-special" onclick="openProductModal('Refresco J', '$2.99', 'Refresco frío de 500ml, disponible en varias variedades.', ['https://placehold.co/600x400/2196F3/FFFFFF?text=Refresco+1', 'https://placehold.co/600x400/673AB7/FFFFFF?text=Refresco+2', 'https://placehold.co/600x400/00BCD4/FFFFFF?text=Refresco+3'])">
+            <img src="https://placehold.co/300x220/2196F3/FFFFFF?text=Refresco" class="card-img-top" alt="Bebida">
+            <div class="card-body">
+              <h5 class="card-title">Refresco J</h5>
+              <p class="card-text">Refresco frío de 500ml, disponible en varias variedades.</p>
+              <p class="card-price">$2.99</p>
+              <button class="btn btn-add"><i class="fas fa-plus"></i> Añadir</button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card card-special" onclick="openProductModal('Brownie J', '$5.99', 'Brownie caliente con helado de vainilla y salsa de chocolate.', ['https://placehold.co/600x400/9C27B0/FFFFFF?text=Brownie+1', 'https://placehold.co/600x400/795548/FFFFFF?text=Brownie+2', 'https://placehold.co/600x400/607D8B/FFFFFF?text=Brownie+3'])">
+            <img src="https://placehold.co/300x220/9C27B0/FFFFFF?text=Brownie" class="card-img-top" alt="Postre">
+            <div class="card-body">
+              <h5 class="card-title">Brownie J</h5>
+              <p class="card-text">Brownie caliente con helado de vainilla y salsa de chocolate.</p>
+              <p class="card-price">$5.99</p>
+              <button class="btn btn-add"><i class="fas fa-plus"></i> Añadir</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promociones -->
+  <section id="promociones" class="section promotions">
+    <div class="container">
+      <h2 class="section-title">¡Ofertas Imperdibles!</h2>
+      <div id="promoCarousel" class="carousel slide carousel-dark" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+              <div class="col-lg-9">
+                <div class="card border-0">
+                  <div class="row g-0 align-items-center">
+                    <div class="col-md-5 position-relative">
+                      <div class="promo-badge">¡25% OFF!</div>
+                      <img src="https://placehold.co/500x400/4CAF50/FFFFFF?text=Combo+Familiar" class="img-fluid rounded-start" alt="Combo Familiar">
+                    </div>
+                    <div class="col-md-7">
+                      <div class="card-body">
+                        <h5 class="card-title text-danger">Combo Familiar J</h5>
+                        <p class="card-text">2 hamburguesas, 2 papas grandes, 2 refrescos y 1 postre.</p>
+                        <p><span class="price-original">$25.99</span> <span class="price-sale">$19.99</span></p>
+                        <div class="countdown">Termina en: 06:00:00</div>
+                        <button class="btn btn-primary btn-lg mt-2">Aprovechar Oferta</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-lg-9">
+                <div class="card border-0">
+                  <div class="row g-0 align-items-center">
+                    <div class="col-md-5 position-relative">
+                      <div class="promo-badge">¡24% OFF!</div>
+                      <img src="https://placehold.co/500x400/FF9800/FFFFFF?text=Doble+Hamburguesa" class="img-fluid rounded-start" alt="Doble Combo">
+                    </div>
+                    <div class="col-md-7">
+                      <div class="card-body">
+                        <h5 class="card-title text-danger">Doble Combo J</h5>
+                        <p class="card-text">2 hamburguesas dobles, papas grandes, refresco grande y postre.</p>
+                        <p><span class="price-original">$20.99</span> <span class="price-sale">$15.99</span></p>
+                        <div class="countdown">Termina en: 12:00:00</div>
+                        <button class="btn btn-primary btn-lg mt-2">Aprovechar Oferta</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-lg-9">
+                <div class="card border-0">
+                  <div class="row g-0 align-items-center">
+                    <div class="col-md-5 position-relative">
+                      <div class="promo-badge">¡23% OFF!</div>
+                      <img src="https://placehold.co/500x400/3F51B5/FFFFFF?text=Combo+Almuerzo" class="img-fluid rounded-start" alt="Combo Almuerzo">
+                    </div>
+                    <div class="col-md-7">
+                      <div class="card-body">
+                        <h5 class="card-title text-danger">Combo Almuerzo J</h5>
+                        <p class="card-text">Hamburguesa, papas medianas, refresco mediano y galleta.</p>
+                        <p><span class="price-original">$12.99</span> <span class="price-sale">$9.99</span></p>
+                        <div class="countdown">Termina en: 23:59:59</div>
+                        <button class="btn btn-primary btn-lg mt-2">Aprovechar Oferta</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#promoCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#promoCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo Pedir -->
+  <section id="como-pedir" class="section">
+    <div class="container">
+      <h2 class="section-title">Tan fácil como 1, 2, 3</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="position-relative">
+            <div class="step-number">1</div>
+            <div class="step-card">
+              <i class="fas fa-mobile-alt step-icon"></i>
+              <h5>Elige</h5>
+              <p>Explora nuestro menú y elige tu combo favorito desde tu dispositivo móvil o computadora.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="position-relative">
+            <div class="step-number">2</div>
+            <div class="step-card">
+              <i class="fas fa-credit-card step-icon"></i>
+              <h5>Paga y Rastrea</h5>
+              <p>Paga online de forma segura y rastrea tu pedido en tiempo real con nuestro sistema de seguimiento.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="position-relative">
+            <div class="step-number">3</div>
+            <div class="step-card">
+              <i class="fas fa-motorcycle step-icon"></i>
+              <h5>Recibe y Disfruta</h5>
+              <p>Recibe tu comida caliente en la puerta de tu casa y disfruta del auténtico sabor COMBOS J.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section id="testimonios" class="section">
+    <div class="container">
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="testimonial-card">
+                  <img src="https://placehold.co/100x100/9C27B0/FFFFFF?text=CM" alt="Cliente" class="profile-img">
+                  <h5>Carlos Mendoza</h5>
+                  <div class="stars">
+                    ★★★★★
+                  </div>
+                  <p>"¡Increíble! Las mejores papas fritas que he probado. El servicio a domicilio fue super rápido y la comida llegó caliente. COMBOS J es mi lugar favorito para pedir comida."</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="testimonial-card">
+                  <img src="https://placehold.co/100x100/3F51B5/FFFFFF?text=LR" alt="Cliente" class="profile-img">
+                  <h5>Lucía Ramírez</h5>
+                  <div class="stars">
+                    ★★★★★
+                  </div>
+                  <p>"Las hamburguesas son de otro nivel. Ingredientes frescos y porciones generosas. Mi familia y yo somos clientes frecuentes. ¡Totalmente recomendado! El sabor es insuperable."</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <div class="row justify-content-center">
+              <div class="col-lg-8">
+                <div class="testimonial-card">
+                  <img src="https://placehold.co/100x100/4CAF50/FFFFFF?text=AG" alt="Cliente" class="profile-img">
+                  <h5>Andrés Gómez</h5>
+                  <div class="stars">
+                    ★★★★☆
+                  </div>
+                  <p>"Excelente sabor y atención. El único detalle es que en hora pico el tiempo de entrega puede aumentar un poco, pero la calidad lo compensa. Las salsas caseras son un diferenciador clave."</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <h2 class="section-title">¿Tienes hambre? Escríbenos</h2>
+      <div class="row g-5">
+        <div class="col-lg-6">
+          <div class="contact-form position-relative">
+            <form>
+              <div class="mb-4">
+                <label for="nombre" class="form-label fw-bold">Nombre</label>
+                <input type="text" class="form-control form-control-lg" id="nombre" placeholder="Tu nombre completo" required>
+              </div>
+              <div class="mb-4">
+                <label for="email" class="form-label fw-bold">Correo Electrónico</label>
+                <input type="email" class="form-control form-control-lg" id="email" placeholder="tu@email.com" required>
+              </div>
+              <div class="mb-4">
+                <label for="mensaje" class="form-label fw-bold">Mensaje</label>
+                <textarea class="form-control form-control-lg" id="mensaje" rows="5" placeholder="Tu mensaje..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg w-100 py-3">Enviar Mensaje</button>
+            </form>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="map-container">
+            <div class="map-placeholder">
+              <div>
+                <i class="fas fa-map-marker-alt" style="font-size: 3rem; color: var(--rojo); margin-bottom: 15px;"></i>
+                <h5>Ubicación de Nuestro Local</h5>
+                <p>Av. Principal 123, Ciudad Comercial<br>Horario: Lunes a Domingo 11:00 am - 11:00 pm</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-info mt-4">
+            <h5 class="text-center mb-4" style="color: var(--rojo);">Información de Contacto</h5>
+            <p><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad Comercial</p>
+            <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+            <p><i class="fas fa-envelope"></i> contacto@combosj.com</p>
+            <p><i class="fas fa-clock"></i> Lunes a Domingo: 11:00 am - 11:00 pm</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-5 mb-md-0">
+          <h5>COMBOS J</h5>
+          <p style="color: #ccc; line-height: 1.7;">La mejor experiencia de comida rápida con ingredientes frescos, sabor inigualable y hecho con mucho amor. Desde 2015 satisfaciendo los paladares más exigentes.</p>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-5 mb-md-0">
+            <h5>Enlaces Rápidos</h5>
+            <ul class="list-unstyled">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#especialidades">Nuestro Menú</a></li>
+                <li><a href="#promociones">Promociones Actuales</a></li>
+                <li><a href="#como-pedir">Cómo Realizar un Pedido</a></li>
+                <li><a href="#testimonios">Opiniones de Clientes</a></li>
+                <li><a href="#contacto">Contáctanos</a></li>
+            </ul>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-5 mb-md-0">
+          <h5>Contáctanos</h5>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-map-marker-alt"></i> Av. Principal 123, Ciudad Comercial</li>
+            <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+            <li><i class="fas fa-mobile-alt"></i> WhatsApp: (555) 987-6543</li>
+            <li><i class="fas fa-envelope"></i> contacto@combosj.com</li>
+            <li><i class="fas fa-clock"></i> 11:00 am - 11:00 pm</li>
+          </ul>
+        </div>
+        <!-- <div class="col-lg-3 col-md-6 mb-5 mb-md-0">
+          <h5>Síguenos</h5>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+          </div>
+          <p class="mt-4" style="color: #ccc; font-size: 0.9rem;">Suscríbete a nuestro newsletter para recibir ofertas exclusivas y novedades.</p>
+        </div> -->
+      </div>
+      <div class="copyright">
+        © 2024 COMBOS J. Todos los derechos reservados. Diseñado con ❤️ para los amantes de la buena comida.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Producto -->
+  <div id="productModal" class="modal-product">
+    <div class="modal-content-product">
+      <div class="modal-header-product">
+        <h5 class="modal-title-product" id="productTitle">Producto</h5>
+        <button class="close-modal" onclick="closeProductModal()">&times;</button>
+      </div>
+      <div class="modal-body-product">
+        <div class="product-images">
+          <div class="carousel-product">
+            <img id="productImage" src="" alt="Producto">
+            <div class="carousel-controls">
+              <button class="carousel-control" onclick="prevImage()"><i class="fas fa-chevron-left"></i></button>
+              <button class="carousel-control" onclick="nextImage()"><i class="fas fa-chevron-right"></i></button>
+            </div>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-price" id="productPrice">$0.00</p>
+          <p class="product-description" id="productDescription">Descripción del producto.</p>
+          
+          <div class="product-features">
+            <h4>Características</h4>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Ingredientes 100% naturales y frescos</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Preparación artesanal con recetas exclusivas</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Porciones generosas y satisfactorias</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Embalaje ecológico y resistente</span>
+            </div>
+            <div class="feature-item">
+              <i class="fas fa-check-circle"></i>
+              <span>Opción de personalización disponible</span>
+            </div>
+          </div>
+          
+          <button class="btn-modal" onclick="closeProductModal()">
+            <i class="fas fa-shopping-cart"></i> Añadir al Pedido - <span id="priceInButton"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/scripts.js"></script>
+
+   
+</body>
+</html>
